@@ -5,7 +5,7 @@ THEME
 
 - Download latest theme release
 
-- Extract 
+- Extract "theme-emulga-box.zip"
 
 - Copy "Emulga Box" folder
 
@@ -21,11 +21,13 @@ SPLASHSCREEN
 
 - Go to root "/" using the breadcrumb path
 
-- Delete all the ".mp4" video files in the folder "RECALBOX/recalbox/system/ressources/splash"
+- Navigate to "RECALBOX/recalbox/system/ressources/splash" folder
 
-- Delete all the ".png" image files in the folder "RECALBOX/recalbox/system/ressources/splash"
+- Delete all the files in the folder
 
-- Paste new splashscreen files in "RECALBOX/recalbox/system/ressources/splash"
+- Copy all the files in "splash" folder
+
+- Paste all the files in "RECALBOX/recalbox/system/ressources/splash" folder
 
 - Go to root "/" using the breadcrumb path
 
