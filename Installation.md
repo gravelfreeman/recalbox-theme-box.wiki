@@ -1,5 +1,3 @@
-# INSTALLATION
-
 THEME
 -----
 
