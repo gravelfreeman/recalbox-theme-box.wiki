@@ -9,6 +9,8 @@ THEME
 
 - Copy "Emulga Box" folder
 
+- Activate hidden files and folders
+
 - Access your Recalbox through network
 
 - Navigate to "RECALBOX/share/system/.emulationstation/themes"
@@ -16,7 +18,8 @@ THEME
 - Paste "Emulga Box" folder
 
 SPLASHSCREEN
------------
+------------
+
 - Login to your Recalbox using WinSCP (https://git.io/fx9f8)
 
 - Go to root "/" using the breadcrumb path
