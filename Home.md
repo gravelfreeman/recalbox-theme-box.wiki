@@ -1,7 +1,7 @@
 Installation
 ============
 
-THEME
+Theme
 -----
 
 - Download latest theme release
@@ -18,7 +18,7 @@ THEME
 
 - Paste "Emulga Box" folder
 
-SPLASHSCREEN
+Splashscreen
 ------------
 
 - Login to your Recalbox using WinSCP (https://git.io/fx9f8)
