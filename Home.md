@@ -56,19 +56,3 @@ Splashscreen
 - Access Recalbox Manager using your Recalbox IP address in a web browser
 
 - Edit "recalbox.conf" to the length of your choice
-
-OUTDATED METHOD :
-
-- Go to root "/" using the breadcrumb path
-
-- Navigate to "RECALBOX/etc/init.d/"
-
-- Open console and type "mount -o remount,rw /" without the brackets
-
-- Right click "S02splash" file and edit
-
-- Once in text editor locate the line "# Finish with a one second fade out."
-
-- Add a new line under and write sleep 38 (always have 20 seconds less than the total length of your video. In our case the video last 60 seconds, so 60-20=40)
-
-- Save and quit WinSCP
